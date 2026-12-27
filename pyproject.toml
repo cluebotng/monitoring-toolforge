@@ -4,7 +4,7 @@ version = "1.0"
 requires-python = ">=3.14"
 dependencies = [
     "prometheus-client (>=0.27.0,<0.28.0)",
-    "fastapi[standard] (>=0.168.0,<0.169.0)",
+    "fastapi[standard] (>=0.169.1,<0.170.0)",
     "aiohttp (>=3.14.5,<4.0.0)",
     "asyncmy ; python_version <'4.0'",
     "pyyaml (>=6.0.3,<7.0.0)",
